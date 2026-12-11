@@ -8,6 +8,14 @@
 > **Autoridad:** `docs/00-master-blueprint.md` define el alcance; este documento define la ejecución. Si
 > una regla de este archivo contradice el blueprint, prevalece el blueprint y este archivo se corrige.
 
+> [!IMPORTANT]
+> **Quick Start para Agentes (Ramp-Up Exprés):**
+> - **Estado actual:** Fase documental (Pre-Etapa 1A). **No hay código productivo en `src/` todavía.**
+> - **Contratos primero (`FR-01`):** Nunca declares tipos de datos intercambiados en `src/frontend` o `src/backend`. Importa siempre desde `contracts/`.
+> - **Fronteras estrictas (`FR-02`):** `src/frontend` tiene prohibido importar código de `src/backend` o dependencias de BD (`pg`, etc.).
+> - **Dinero y magnitudes (`NUM-01` / `NUM-04`):** Prohibido `float` para dinero (usar `Centavos` o `DecimalString`). Toda magnitud física declara unidad.
+> - **Espacial (`GEO-01`):** Toda entidad territorial exige CRS (`srid`/`EPSG`).
+
 | Campo | Valor |
 | --- | --- |
 | Versión | `1.1.0` |
