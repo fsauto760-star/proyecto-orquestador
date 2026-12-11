@@ -1,4 +1,4 @@
-# Proyecto Orquestador
+# Proyecto Orquestador 
 
 **Plataforma de gobernanza arquitectónica para desarrollo de software asistido por IA.**
 
