@@ -1,0 +1,25 @@
+# Dependencias y artefactos
+node_modules/
+dist/
+build/
+coverage/
+
+# Entornos y secretos
+.env
+.env.*
+!.env.example
+
+# Python (V2)
+.venv/
+__pycache__/
+*.pyc
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs y temporales
+*.log
+npm-debug.log*
+*.tmp
